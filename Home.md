@@ -1,4 +1,4 @@
-# WIKI Tutoriál – Implementace Vánoční Hry
+# Vánoční hra
 
 ## Úvod
 
