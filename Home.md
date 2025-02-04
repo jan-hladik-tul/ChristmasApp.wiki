@@ -2,7 +2,7 @@
 
 ## Úvod
 
-Tato aplikace je vánoční hra, ve které hráč ovládá saně (nebo tedy SantaMobile) umístěné na spodní části obrazovky. Úkolem hráče je chytat padající dárky, které přispívají ke zvyšování bodů. Ve hře se také objevují vzácné power-upy, které dočasně zvýší bodovou hodnotu každého chyceného dárku (2× multiplier po dobu 5 sekund). Hra běží po předem stanovenou dobu ( 60 sekund) a po vypršení času se zobrazí finální skóre hráče.
+Jedná se o jednoduchou hru, ve které hráč ovládá saně (nebo tedy SantaMobile) umístěné na spodní části obrazovky. Úkolem hráče je chytat padající dárky, které přispívají ke zvyšování bodů. Ve hře se také objevují vzácné power-upy, které dočasně zvýší bodovou hodnotu každého chyceného dárku (2× multiplier po dobu 5 sekund). Hra běží po předem stanovenou dobu ( 60 sekund) a po vypršení času se zobrazí finální skóre hráče. Vzhled hry byl inspirován "ošklivými" vánočními svetry, proto zvolené barevné kombinace nemusí lahodit oku. 
 
 ## Struktura Aplikace
 
